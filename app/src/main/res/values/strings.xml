@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">星轨计数器</string>
+    <string name="description">一个轻量、离线的 Android 测试应用</string>
+    <string name="version">版本 %1$s</string>
+    <string name="counter_value">当前计数：%1$d</string>
+    <string name="increase">增加一次</string>
+    <string name="decrease">减少一次</string>
+    <string name="reset">重置计数</string>
+    <string name="hint">计数会自动保存，重新打开应用后仍可继续。</string>
+</resources>
